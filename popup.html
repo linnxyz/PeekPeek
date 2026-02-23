@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PeekPeek</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="header">
+        <div class="title">PeekPeek</div>
+        <div class="controls">
+            <button id="scanBtn" class="btn">Scan</button>
+        </div>
+    </div>
+
+    <div style="display:flex;gap:8px;margin-bottom:8px">
+        <input id="searchBox" class="search" placeholder="Filter results..." aria-label="Filter storage" />
+        <button id="clearBtn" title="Clear results" class="small-btn secondary">Clear</button>
+    </div>
+
+    <div id="output" class="results">
+        <div class="no-data tiny">Click "Scan" to see what this site stores</div>
+    </div>
+  <script src="popup.js"></script>
+</body>
+</html>
